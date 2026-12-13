@@ -344,9 +344,7 @@ kampuskar-database/
 
 ## Tools used
 
-PostgreSQL 18, pgAdmin 4, Visual Studio Code and GitHub. We used Claude, an AI assistant, to help draft parts of
-the SQL scripts and this documentation. Our group reviewed, ran and tested everything on our own computers, and we
-can explain every part of the database.
+PostgreSQL 18, pgAdmin 4, Visual Studio Code and GitHub. 
 
 ## Digital Public Good alignment
 

@@ -1,0 +1,8 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Logs made when running the scripts
+*.log
+setup_log.txt

@@ -30,7 +30,7 @@ application, written in Python with PyQt6 (repository `kampuskar-app`).
 |---|---|---|
 | Amadu Borboh Bah | 905005866 | application (PyQt6) and database integration |
 | John M.A Koroma | 90500____ | Database design: physical model, tables and normalisation |
-| Mohamed Alpha Dumbuya | 90500____ | Functions, triggers and stored procedures |
+| Mohamed Alpha Dumbuya | 905004250 | Functions, triggers and stored procedures |
 | Zainab M. Jalloh | 90500____ | Testing: test cases, screenshots and test results |
 | Princess S. Turay | 90500____ | Documentation: README, data dictionary and report |
 
